@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusMart | Group 8 Student Marketplace</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Course Strip -->
+  <div class="top-strip">
+    <div class="container">
+      <span>ICB 3215 – Web Application Technologies | Group 8: Student Marketplace</span>
+      <span>Buy &amp; Sell Within Campus</span>
+    </div>
+  </div>
+
+  <!-- Shared Header & Navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">G8</span>
+        <span>CampusMart</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link active">Browse Items</a>
+        <a href="sell.html" class="nav-link">+ Post Item</a>
+        <a href="wishlist.html" class="nav-link">
+          Wishlist <span class="badge-count" id="nav-wishlist-count">0</span>
+        </a>
+        <a href="about.html" class="nav-link">Group 8</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-banner">
+    <div class="container hero-content">
+      <div>
+        <h1>Student Buy &amp; Sell Marketplace</h1>
+        <p>Browse 200+ verified student listings across electronics, laptops, phones, textbooks, hostel essentials, and more—or list your own item in seconds.</p>
+      </div>
+      <a href="sell.html" class="btn btn-primary">+ Sell an Item</a>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="main-content container">
+    <div class="marketplace-layout">
+      <!-- Category & Price Filter Sidebar -->
+      <aside class="filter-panel" aria-label="Filter Marketplace Items">
+        <h2>Filter Listings</h2>
+
+        <div class="filter-group">
+          <label for="search-input">Search Keyword</label>
+          <input
+            type="search"
+            id="search-input"
+            class="form-control"
+            placeholder="e.g. HP, mattress, calculator..."
+          />
+        </div>
+
+        <div class="filter-group">
+          <label for="category-select">Category</label>
+          <select id="category-select" class="form-control">
+            <option value="All">All Categories (200)</option>
+            <option value="Electronics & Gadgets">Electronics &amp; Gadgets</option>
+            <option value="Computing & Laptops">Computing &amp; Laptops</option>
+            <option value="Phones & Accessories">Phones &amp; Accessories</option>
+            <option value="Textbooks & Study Materials">Textbooks &amp; Study Materials</option>
+            <option value="Hostel & Room Essentials">Hostel &amp; Room Essentials</option>
+            <option value="Fashion & Apparel">Fashion &amp; Apparel</option>
+            <option value="Bags, Shoes & Accessories">Bags, Shoes &amp; Accessories</option>
+            <option value="Sports, Fitness & Everyday Gear">Sports, Fitness &amp; Everyday Gear</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label>Price Range (KES)</label>
+          <div class="price-row">
+            <input type="number" id="min-price" class="form-control" placeholder="Min" min="0" />
+            <input type="number" id="max-price" class="form-control" placeholder="Max" min="0" />
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label for="condition-select">Condition</label>
+          <select id="condition-select" class="form-control">
+            <option value="All">Any Condition</option>
+            <option value="New">New</option>
+            <option value="Like New">Like New</option>
+            <option value="Used - Good">Used - Good</option>
+          </select>
+        </div>
+
+        <button type="button" id="reset-filters-btn" class="btn btn-outline" style="width: 100%;">
+          Reset All Filters
+        </button>
+      </aside>
+
+      <!-- Catalogue Area -->
+      <section aria-label="Marketplace Catalogue">
+        <div class="catalog-toolbar">
+          <div class="results-summary" id="results-summary">
+            Loading items...
+          </div>
+
+          <div>
+            <label for="sort-select" style="font-size: 0.85rem; margin-right: 6px;">Sort:</label>
+            <select id="sort-select" class="form-control" style="width: auto; display: inline-block;">
+              <option value="default">Newest First</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="title-asc">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="items-grid" id="items-grid">
+          <!-- Populated dynamically via fetch() in js/app.js -->
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 CampusMart – ICB 3215 Group 8 (Student Marketplace)</span>
+      <span>Built with HTML, CSS, JavaScript, JSON &amp; localStorage</span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
