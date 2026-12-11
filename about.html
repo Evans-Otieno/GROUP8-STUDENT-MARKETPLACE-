@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Group 8 Details | CampusMart – ICB 3215</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Course Strip -->
+  <div class="top-strip">
+    <div class="container">
+      <span>ICB 3215 – Web Application Technologies | Group 8: Student Marketplace</span>
+      <span>Group Members &amp; Architecture</span>
+    </div>
+  </div>
+
+  <!-- Shared Header & Navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">G8</span>
+        <span>CampusMart</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Browse Items</a>
+        <a href="sell.html" class="nav-link">+ Post Item</a>
+        <a href="wishlist.html" class="nav-link">
+          Wishlist <span class="badge-count" id="nav-wishlist-count">0</span>
+        </a>
+        <a href="about.html" class="nav-link active">Group 8</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content container" style="padding-top: 24px;">
+    <div class="form-card" style="max-width: 920px;">
+      <h1>ICB 3215 – Group 8: Student Marketplace (Buy and Sell)</h1>
+      <p class="subtitle">
+        Built with pure HTML, CSS, and JavaScript using <code>fetch()</code> with JSON data, DOM rendering, search and category/price filtering, JavaScript form validation, and <code>localStorage</code> persistence.
+      </p>
+
+      <h2 style="font-size: 1.1rem; margin-bottom: 10px;">Catalog Overview (200 Items Across 8 Categories)</h2>
+      <p style="font-size: 0.92rem; color: var(--text-muted); margin-bottom: 18px;">
+        Electronics &amp; Gadgets (25), Computing &amp; Laptops (25), Phones &amp; Accessories (25), Textbooks &amp; Study Materials (25), Hostel &amp; Room Essentials (25), Fashion &amp; Apparel (25), Bags, Shoes &amp; Accessories (25), and Sports, Fitness &amp; Everyday Gear (25).
+      </p>
+
+      <h2 style="font-size: 1.1rem; margin-bottom: 10px;">Group 8 Members &amp; Responsibilities</h2>
+      <div style="overflow-x: auto;">
+        <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
+          <thead>
+            <tr style="background-color: #f5f5f7; text-align: left;">
+              <th style="padding: 10px; border: 1px solid var(--border-color);">Member Name</th>
+              <th style="padding: 10px; border: 1px solid var(--border-color);">Registration No.</th>
+              <th style="padding: 10px; border: 1px solid var(--border-color);">GitHub Username</th>
+              <th style="padding: 10px; border: 1px solid var(--border-color);">Assigned Role</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">Evance Otieno</td>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">I 132/G/12191/24</td>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">@evance-otieno</td>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">Repo setup, JSON catalog (200 items) &amp; <code>fetch()</code> / DOM rendering</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">Group Member 2</td>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">REG-NO-2</td>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">@member2</td>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">Shared layout, multi-page navigation &amp; responsive <code>css/styles.css</code></td>
+            </tr>
+            <tr>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">Group Member 3</td>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">REG-NO-3</td>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">@member3</td>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">Search, category &amp; price range filtering + sorting logic</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">Group Member 4</td>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">REG-NO-4</td>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">@member4</td>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">Post item form (<code>sell.html</code>) &amp; JS validation with error messages</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">Group Member 5</td>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">REG-NO-5</td>
+              <td style="padding: 10px; border: 1px solid var(--border-color);">@member5</td>
+              <td style="padding: 10px; border: 1px solid var(--border-color);"><code>localStorage</code> wishlist &amp; posted items persistence + <code>README.md</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 CampusMart – ICB 3215 Group 8 (Student Marketplace)</span>
+      <span>Built with HTML, CSS, JavaScript, JSON &amp; localStorage</span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
