@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Wishlist | CampusMart – Group 8</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Course Strip -->
+  <div class="top-strip">
+    <div class="container">
+      <span>ICB 3215 – Web Application Technologies | Group 8: Student Marketplace</span>
+      <span>Saved Wishlist Items</span>
+    </div>
+  </div>
+
+  <!-- Shared Header & Navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">G8</span>
+        <span>CampusMart</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Browse Items</a>
+        <a href="sell.html" class="nav-link">+ Post Item</a>
+        <a href="wishlist.html" class="nav-link active">
+          Wishlist <span class="badge-count" id="nav-wishlist-count">0</span>
+        </a>
+        <a href="about.html" class="nav-link">Group 8</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content container" style="padding-top: 24px;">
+    <div class="catalog-toolbar">
+      <div>
+        <h1 style="font-size: 1.35rem;">My Saved Wishlist</h1>
+        <p class="results-summary" id="wishlist-summary">Loading saved items...</p>
+      </div>
+
+      <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+        <a href="index.html" class="btn btn-outline">Continue Shopping</a>
+        <button type="button" id="clear-wishlist-btn" class="btn btn-danger">Clear Wishlist</button>
+      </div>
+    </div>
+
+    <div class="items-grid" id="wishlist-grid">
+      <!-- Populated dynamically from localStorage in js/app.js -->
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 CampusMart – ICB 3215 Group 8 (Student Marketplace)</span>
+      <span>Built with HTML, CSS, JavaScript, JSON &amp; localStorage</span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
