@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Post an Item | CampusMart – Group 8</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Course Strip -->
+  <div class="top-strip">
+    <div class="container">
+      <span>ICB 3215 – Web Application Technologies | Group 8: Student Marketplace</span>
+      <span>List a Student Item for Sale</span>
+    </div>
+  </div>
+
+  <!-- Shared Header & Navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">G8</span>
+        <span>CampusMart</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Browse Items</a>
+        <a href="sell.html" class="nav-link active">+ Post Item</a>
+        <a href="wishlist.html" class="nav-link">
+          Wishlist <span class="badge-count" id="nav-wishlist-count">0</span>
+        </a>
+        <a href="about.html" class="nav-link">Group 8</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content container">
+    <div class="form-card">
+      <h1>Post a New Item for Sale</h1>
+      <p class="subtitle">Fill in the details below. Validated listings are saved in your browser with <code>localStorage</code> so they stay available across refreshes.</p>
+
+      <div id="form-status" class="status-banner" role="status" aria-live="polite"></div>
+
+      <form id="sell-item-form" novalidate>
+        <div class="form-row">
+          <label for="item-title">Item Title *</label>
+          <input
+            type="text"
+            id="item-title"
+            name="title"
+            class="form-control"
+            placeholder="e.g. HP EliteBook 840 G5 Charger or 4x6 Mattress"
+          />
+          <div class="error-msg" id="error-title"></div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label for="item-category">Category *</label>
+            <select id="item-category" name="category" class="form-control">
+              <option value="">-- Select Category --</option>
+              <option value="Electronics & Gadgets">Electronics &amp; Gadgets</option>
+              <option value="Computing & Laptops">Computing &amp; Laptops</option>
+              <option value="Phones & Accessories">Phones &amp; Accessories</option>
+              <option value="Textbooks & Study Materials">Textbooks &amp; Study Materials</option>
+              <option value="Hostel & Room Essentials">Hostel &amp; Room Essentials</option>
+              <option value="Fashion & Apparel">Fashion &amp; Apparel</option>
+              <option value="Bags, Shoes & Accessories">Bags, Shoes &amp; Accessories</option>
+              <option value="Sports, Fitness & Everyday Gear">Sports, Fitness &amp; Everyday Gear</option>
+            </select>
+            <div class="error-msg" id="error-category"></div>
+          </div>
+
+          <div class="form-row">
+            <label for="item-price">Price (KES) *</label>
+            <input
+              type="number"
+              id="item-price"
+              name="price"
+              class="form-control"
+              placeholder="e.g. 1500"
+              min="1"
+              step="1"
+            />
+            <div class="error-msg" id="error-price"></div>
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label for="item-condition">Condition *</label>
+            <select id="item-condition" name="condition" class="form-control">
+              <option value="">-- Select Condition --</option>
+              <option value="New">New</option>
+              <option value="Like New">Like New</option>
+              <option value="Used - Good">Used - Good</option>
+            </select>
+            <div class="error-msg" id="error-condition"></div>
+          </div>
+
+          <div class="form-row">
+            <label for="item-location">Hostel / Campus Area *</label>
+            <input
+              type="text"
+              id="item-location"
+              name="location"
+              class="form-control"
+              placeholder="e.g. Bondo Hostel Block B"
+            />
+            <div class="error-msg" id="error-location"></div>
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label for="item-seller">Seller Name *</label>
+            <input
+              type="text"
+              id="item-seller"
+              name="seller"
+              class="form-control"
+              placeholder="e.g. Evance Otieno"
+            />
+            <div class="error-msg" id="error-seller"></div>
+          </div>
+
+          <div class="form-row">
+            <label for="item-image">Image Path or URL (Optional)</label>
+            <input
+              type="text"
+              id="item-image"
+              name="image"
+              class="form-control"
+              placeholder="e.g. images/electronics/item.jpg or https://..."
+            />
+            <div class="error-msg" id="error-image"></div>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px;">
+          <button type="submit" class="btn btn-primary">Publish Listing</button>
+          <a href="index.html" class="btn btn-outline">Back to Catalogue</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 CampusMart – ICB 3215 Group 8 (Student Marketplace)</span>
+      <span>Built with HTML, CSS, JavaScript, JSON &amp; localStorage</span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
